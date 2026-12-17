@@ -211,13 +211,13 @@ export default function AboutSection() {
                 </a>
 
                 <a
-                  href="https://drive.google.com/file/d/1-oJD9nn3_I7LUtYqrV7lfpL051uLKTJD/view?usp=drivesdk"
+                  href="/mariam-cv.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center gap-3 px-8 py-3 rounded-full border border-highlight bg-highlight-dim text-highlight hover:bg-highlight hover:text-primary transition-all duration-500 shadow-[0_0_25px_rgba(201,107,90,0.1)] hover:shadow-[0_0_35px_rgba(201,107,90,0.25)]"
                 >
                   <FaRegFileLines className="w-4 h-4 transition-transform group-hover:scale-110" />
-                  <span className="text-sm font-bold tracking-wide">View Resume</span>
+                  <span className="text-sm font-bold tracking-wide">View CV</span>
                 </a>
               </div>
             </div>
